@@ -53,7 +53,7 @@ A movie and TV discovery platform built around multiple sources, with portable m
 
 **JavaScript** · **Vercel**
 
-[Repository →](https://github.com/caca1403/cine-pulse) · [Live PROMOTION site →](https://cine-pulse-drab.vercel.app/)
+[Repository →](https://github.com/caca1403/cine-pulse) · [Live PROMOTION site →](https://cinepulse.cinepulse.workers.dev/)
 
 </td>
 <td width="50%" valign="top">
