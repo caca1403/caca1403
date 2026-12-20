@@ -21,7 +21,7 @@ I'm a data science student who enjoys building web products from idea to deploym
 | | |
 |:--|:--|
 | 🎓 **Learning** | Data Science and Analytics |
-| 🎬 **Building** | [CinePulse](https://cine-pulse-drab.vercel.app/) — movie and TV discovery |
+| 🎬 **Building** | [CinePulse](https://cinepulse.cinepulse.workers.dev/) — movie and TV discovery |
 | 🧠 **Exploring** | Machine-learning-assisted recommendations |
 | 🌍 **Based in** | Türkiye |
 
